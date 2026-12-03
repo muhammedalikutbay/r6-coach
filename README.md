@@ -260,7 +260,7 @@ Hata bildirimleri, test sonuçları ve fikirler memnuniyetle karşılanır: bir 
 
 - [redraskal/r6-dissect](https://github.com/redraskal/r6-dissect) (MIT): `.rec` replay ayrıştırıcısı. R6 Coach, yamalı bir çatalını `tools/r6-dissect/` içinde barındırır (bkz. `UPSTREAM.md`, `LICENSE`).
 - [Arenyze](https://arenyze.com): kendi API anahtarınızla rank ve sezon verileri.
-- Üçüncü taraf kod ve veri kaynaklarının tam listesi [CREDITS.md](CREDITS.md) dosyasında, görsel telif notu [app/static/assets/CREDITS.md](app/static/assets/CREDITS.md) dosyasındadır.
+- Üçüncü taraf kod ve veri kaynaklarının tam listesi [CREDITS.md](CREDITS.md) dosyasında, görsel telif notu [app/static/assets/CREDITS.md](app/static/assets/CREDITS.md) dosyasındadır. 
 
 ### Lisans
 
